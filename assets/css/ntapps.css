@@ -1,0 +1,44 @@
+/* NTApps — overrides on top of the Davies template.
+   Only what the content swap needs: the logo mark and the about image.
+   Everything else stays exactly as the template ships it. */
+
+.logo-site {
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo-mark {
+  display: block;
+  width: 34px;
+  height: 41px;
+}
+
+/* the about block shipped a <video>; it is an <img> here */
+.section-about-me .davies-video img.video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* brand strip: keep the wordmarks on the same baseline as the template logos */
+.section-brand .brand-list .img-brand img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+/* the CTA mark: the template paints every path green, which would hide the N */
+.logo-custom .logo-site-sv svg path {
+  fill: #04150A;
+}
+
+/* app names are longer than Davies' project names: keep them on one line and
+   trim the type a touch so the widest one still fits the column */
+.section-selected-work .slick-nav .text-slide {
+  white-space: nowrap;
+  font-size: clamp(28px, 5.3vw, 64px);
+  line-height: clamp(34px, 5.6vw, 70px);
+}
+

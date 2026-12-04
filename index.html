@@ -1,0 +1,1860 @@
+<!DOCTYPE html>
+
+<!--[if IE 8]><html class="ie" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US"> <![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!-->
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US">
+<!--<![endif]-->
+
+<head>
+    <meta charset="utf-8">
+    <title>NTApps — apps para TV, celular e desktop</title>
+    <meta name="author" content="NTApps">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="description"
+        content="NTApps reúne oito apps grátis para Android TV, celular e Windows: NTPlay, NTPlay-gree, NTFlix, NTuber, Velar Browser, Lumen, Velar DNS e VelarCall. Sem conta, sem anúncio e sem telemetria.">>
+
+    <!-- font -->
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/icon/icomoon/style.css">
+    <!-- css -->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/animate.css">
+    <link rel="stylesheet" href="assets/css/odometer.min.css">
+    <link rel="stylesheet" href="assets/css/slick.css">
+    <link rel="stylesheet" href="assets/css/slick.theme.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/styles.css">
+    <link rel="stylesheet" type="text/css" href="assets/css/ntapps.css">
+
+    <!-- Favicon and Touch Icons  -->
+    <link rel="shortcut icon" href="assets/nt/logo/favicon.svg">
+    <link rel="apple-touch-icon-precomposed" href="assets/nt/logo/favicon.svg">
+</head>
+
+<body class="counter-scroll">
+    <canvas class="cursor-trail d-none d-xl-block" id="trail"></canvas>
+
+    <!-- Scroll Top -->
+    <button id="goTop">
+        <span class="border-progress"></span>
+        <span class="ic-wrap">
+            <span class="icon icon-arrow-caret-right"></span>
+        </span>
+    </button>
+    <!-- /Scroll Top -->
+
+    <!-- Preload -->
+    <div class="preloader overflow-hidden">
+        <div class="site-name"><span>NTAPPS</span></div>
+        <div class="preloader-gutters">
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+            <div class="bar">
+                <div class="inner-bar"></div>
+            </div>
+        </div>
+    </div>
+    <!-- /Preload -->
+
+    <main id="wrapper">
+
+        <!-- Left Bar -->
+        <div class="tf-left-bar">
+            <a class="btn-setting-color" data-bs-toggle="offcanvas" href="#settingColorMenu"><i class="icon-gear"></i></a>
+        </div>
+
+        <!-- Header -->
+        <header class="tf-header">
+            <div class="header-inner">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-6 col-md-1">
+                            <a href="index.html" class="logo-site">
+                                <img class="logo-mark" src="assets/nt/logo/mark.svg" alt="NTApps" width="34" height="41">
+                            </a>
+                        </div>
+                        <div class="col-7 d-none d-md-block">
+                            <div class="box-navigation">
+                                <ul class="nav-menu-main">
+                                    <li class="menu-item"><a href="index.html" class="item-link link text-caption"><span>01 /</span>INÍCIO</a></li>
+                                    <li class="menu-item"><a href="#workScroll" class="item-link link text-caption"><span>02 /</span>APPS</a></li>
+                                    <li class="menu-item"><a href="#serviceScroll" class="item-link link text-caption"><span>03 /</span>RECURSOS</a></li>
+                                    <li class="menu-item"><a href="#dicas" class="item-link link text-caption"><span>04 /</span>DICAS</a></li>
+                                    <li class="menu-item has-child">
+                                        <a href="#downloads" class="item-link link text-caption"><span>05 /</span>DOWNLOADS</a>
+                                        <ul class="sub-menu">
+                                            <li class="sub-menu-item"><a href="#downloads" class="item-link link text-caption">ANDROID</a></li>
+                                            <li class="sub-menu-item"><a href="#downloads" class="item-link link text-caption">DESKTOP</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="menu-item"><a href="#contactScroll" class="item-link link text-caption"><span>06 /</span>CONTATO</a></li>
+                                
+                            </div>
+                        </div>
+                        <div class="col-3 col-md-2 d-none d-sm-block">
+                            <div class="header-contact">
+                                <a href="https://github.com/NataNpg" target="_blank" rel="noopener" class="link text-caption">GITHUB.COM/NATANPG</a>
+                                <p class="text-caption">
+                                    BRT <span class="clock"></span>
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-6 col-sm-3 col-md-2 d-flex justify-content-end align-items-start">
+                            <button type="button" class="btn-mobile-menu open-mb-menu text-caption text-white link">
+                                <i class="icon icon-menu"></i>
+                                MENU
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- /Header -->
+        <!-- Hero Banner -->
+        <div class="section-hero-v1">
+            <div class="overlay"></div>
+            <div class="bg-video">
+                <video class="" muted="" autoplay="" loop="" playsinline="">
+                    <source src="assets/images/video/corridor.webm" type="video/mp4">
+                </video>
+                <div class="video-overlay"></div>
+                <div class="video-overlay-2"></div>
+                <div class="video-overlay-2"></div>
+            </div>
+            <div class="content-wrap">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-8">
+                            <div class="col-left">
+                                <ul class="tf-list vertical text-caption fw-medium ">
+                                    <li><a href="#downloads" class="link effectFade fadeUp">ANDROID TV</a></li>
+                                    <li><a href="#downloads" class="link effectFade fadeUp">ANDROID</a></li>
+                                    <li><a href="#downloads" class="link effectFade fadeUp">WINDOWS</a></li>
+                                </ul>
+                                <div class="davies-large">
+                                    <div class="effectFade fadeRotateX">
+                                        NTApps<span class="text-primary">_</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="col-right">
+                                <div class="top text-caption fw-medium d-flex justify-content-between align-items-center effectFade">
+                                    <p class="title text-has-dot ">
+                                        <span class="br-dot"></span>
+                                        DISPONÍVEL PARA DOWNLOAD
+                                    </p>
+                                    <span>
+                                        © 2026
+                                    </span>
+                                </div>
+                                <div class="bot">
+                                    <p class="desc text-white-64 effectFade fadeRight view-visible">
+                                        Oito apps para assistir, navegar e resolver o dia a dia. IPTV com lista M3U, navegador sem
+                                        rastreio, DNS
+                                        criptografado e bloqueio de chamadas — tudo grátis, sem conta e sem anúncio.
+                                    </p>
+                                    <div class="effectFade fadeRight view-visible">
+                                        <a href="#downloads" class="tf-btn ">
+                                            BAIXAR AGORA
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Hero Banner -->
+        <!-- Select Work -->
+        <div class="section-selected-work flat-spacing pb-0" id="workScroll">
+            <div class="bg-img effectFade fadeUp">
+                <img loading="lazy" width="1440" height="720" src="assets/images/item/mountain.png" alt="Image">
+            </div>
+            <div class="content-wrap-1 wrap-list-btn">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="col-left mb-md-0">
+                                <p class="mini-title text-caption text-white-64 effectFade fadeUp">
+                                    OS APPS
+                                </p>
+                                <div class="position-relative effectFade fadeUp no-div">
+                                    <div class="slick-nav">
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">NTPlay</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">NTPlay-gree</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">NTFlix</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">NTuber</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">Velar Browser</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">Lumen</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">Velar DNS</p>
+                                        </div>
+                                        <div>
+                                            <p class="text-slide text-display-2 fw-semibold">VelarCall</p>
+                                        </div>
+                                    </div>
+                                    <div class="image-award">
+                                        <img loading="lazy" width="80" height="80" src="assets/nt/logo/award.svg" alt="Image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <div class="col-right">
+                                <div class="slick-for">
+                                    <div>
+                                        <div class="image effectFade fadeZoom">
+                                            <img src="assets/nt/work/ntplay.jpg" alt="NTPlay">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="assets/nt/work/gree.jpg" alt="NTPlay-gree">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="assets/nt/work/flix.jpg" alt="NTFlix">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="assets/nt/work/tuber.jpg" alt="NTuber">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="assets/nt/work/velar.jpg" alt="Velar Browser">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="assets/nt/work/lumen.jpg" alt="Lumen">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="assets/nt/work/dns.jpg" alt="Velar DNS">
+                                        </div>
+                                    </div>
+                                    <div>
+                                        <div class="image">
+                                            <img src="assets/nt/work/call.jpg" alt="VelarCall">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="content-wrap-2">
+                <div class="container position-relative z-5">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <ul class="work-tag">
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            IPTV
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            M3U
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            4K
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            LIBVLC
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            ANDROID TV
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            FILMES
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            SÉRIES
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            YOUTUBE
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            SPOTIFY
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            NAVEGADOR
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            WINDOWS
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            ELECTRON
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            DESKTOP
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            DNS
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            DOH
+                                        </a>
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="group-btn">
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            CHAMADAS
+                                        </a>
+                                        <a href="#downloads" class="tf-btn style-2">
+                                            OFFLINE
+                                        </a>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="col-6 col-md-4">
+                            <div class="group-btn-slider">
+                                <div class="btn-nav-swiper cs-pointer text-caption fw-medium link nav-prev-swiper">
+                                    <i class="icon icon-arrow-long-left"></i>
+                                    PREV
+                                </div>
+                                <div class="btn-nav-swiper cs-pointer text-caption fw-medium link nav-next-swiper">
+                                    NEXT
+                                    <i class="icon icon-arrow-long-right"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-4">
+                            <div class="col-right">
+                                <p class="text-display-2 letter-space--3 fw-semibold">
+                                    20<span class="text-primary">26</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- /Select Work -->
+        <!-- Feature -->
+        <section class="section-feature flat-spacing tf-btn-swiper-main">
+            <div class="container">
+                <div class="s-header">
+                    <h2 class="text-display-2 fw-semibold letter-space--3 effectFade fadeUp">
+                        Em destaque
+                    </h2>
+                    <a href="#" class="tf-btn">
+                        VER TODOS
+                    </a>
+                </div>
+                <div class="position-relative">
+                    <div dir="ltr" class="swiper tf-swiper swiper-feature" data-preview="2" data-tablet="2" data-mobile-sm="1" data-mobile="1"
+                        data-space-lg="40" data-space-md="30" data-space="15" data-pagination="1" data-pagination-sm="1" data-pagination-md="2"
+                        data-pagination-lg="2">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="wg-feature-v01 hover-img main-mouse-hover">
+                                    <a href="https://github.com/NataNpg/NTPlay/releases" target="_blank" rel="noopener" class="feature-image img-style">
+                                        <img loading="lazy" width="628" height="471" src="assets/nt/feature/ntplay.jpg" alt="NTPlay">
+                                    </a>
+                                    <div class="feature-content">
+                                        <div class="info">
+                                            <p class="tag text-white-64 letter-space--1">IPTV</p>
+                                            <h5 class="name letter-space--2">
+                                                <a href="https://github.com/NataNpg/NTPlay/releases" target="_blank" rel="noopener" class="link">NTPlay</a>
+                                            </h5>
+                                        </div>
+                                        <h5 class="price letter-space--2 text-primary">
+                                            GRÁTIS
+                                        </h5>
+                                    </div>
+                                    <div class="tf-mouse">
+                                        <a href="https://github.com/NataNpg/NTPlay/releases" target="_blank" rel="noopener" class="action tf-btn-2">
+                                            <i class="icon icon-arrow-long-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="wg-feature-v01 hover-img main-mouse-hover">
+                                    <a href="https://github.com/Velar-Labs/Velar-Browser/releases/tag/v1.1.7" target="_blank" rel="noopener" class="feature-image img-style">
+                                        <img loading="lazy" width="628" height="471" src="assets/nt/feature/velar.jpg" alt="Velar Browser">
+                                    </a>
+                                    <div class="feature-content">
+                                        <div class="info">
+                                            <p class="tag text-white-64 letter-space--1">NAVEGADOR</p>
+                                            <h5 class="name letter-space--2">
+                                                <a href="https://github.com/Velar-Labs/Velar-Browser/releases/tag/v1.1.7" target="_blank" rel="noopener" class="link">Velar Browser</a>
+                                            </h5>
+                                        </div>
+                                        <h5 class="price letter-space--2 text-primary">
+                                            GRÁTIS
+                                        </h5>
+                                    </div>
+                                    <div class="tf-mouse">
+                                        <a href="https://github.com/Velar-Labs/Velar-Browser/releases/tag/v1.1.7" target="_blank" rel="noopener" class="action tf-btn-2">
+                                            <i class="icon icon-arrow-long-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="wg-feature-v01 hover-img main-mouse-hover">
+                                    <a href="https://github.com/NataNpg/NTuber/releases/download/v1.1.2/NTuber-1.1.2.apk" target="_blank" rel="noopener" class="feature-image img-style">
+                                        <img loading="lazy" width="628" height="471" src="assets/nt/feature/tuber.jpg" alt="NTuber">
+                                    </a>
+                                    <div class="feature-content">
+                                        <div class="info">
+                                            <p class="tag text-white-64 letter-space--1">MÍDIA</p>
+                                            <h5 class="name letter-space--2">
+                                                <a href="https://github.com/NataNpg/NTuber/releases/download/v1.1.2/NTuber-1.1.2.apk" target="_blank" rel="noopener" class="link">NTuber</a>
+                                            </h5>
+                                        </div>
+                                        <h5 class="price letter-space--2 text-primary">
+                                            GRÁTIS
+                                        </h5>
+                                    </div>
+                                    <div class="tf-mouse">
+                                        <a href="https://github.com/NataNpg/NTuber/releases/download/v1.1.2/NTuber-1.1.2.apk" target="_blank" rel="noopener" class="action tf-btn-2">
+                                            <i class="icon icon-arrow-long-right"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    <div class="group-btn-slider">
+                            <div class="btn-nav-swiper text-caption fw-medium link nav-prev-swiper">
+                                <i class="icon icon-arrow-long-left"></i>
+                                PREV
+                            </div>
+                            <div class="btn-nav-swiper text-caption fw-medium link nav-next-swiper">
+                                NEXT
+                                <i class="icon icon-arrow-long-right"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- <div class="hover-wrap left main-mouse-hover">
+                        <div class="action tf-btn-2 nav-prev-swiper-2 tf-mouse mode-2">
+                            <i class="icon icon-arrow-long-left"></i>
+                        </div>
+                    </div>
+                    <div class="hover-wrap right main-mouse-hover">
+                        <div class="action tf-btn-2 nav-next-swiper-2 tf-mouse mode-2">
+                            <i class="icon icon-arrow-long-right"></i>
+                        </div>
+                    </div> -->
+                </div>
+            </div>
+        </section>
+        <!-- /Feature -->
+        <!-- Service -->
+        <section class="section-service-2 overflow-hidden flat-spacing" id="serviceScroll">
+            <div class="bg-image-list">
+                <div class="bg-image">
+                    <img loading="lazy" width="1440" height="938" src="assets/images/section/bg-service-1.jpg" alt="Image">
+                    <div class="img-item">
+                        <img loading="lazy" width="1440" height="938" src="assets/images/item/overlay.png" alt="Image">
+                    </div>
+                </div>
+                <div class="bg-image">
+                    <img loading="lazy" width="1440" height="938" src="assets/images/section/bg-service-2.jpg" alt="Image">
+                    <div class="img-item">
+                        <img loading="lazy" width="1440" height="938" src="assets/images/item/overlay.png" alt="Image">
+                    </div>
+                </div>
+                <div class="bg-image">
+                    <img loading="lazy" width="1440" height="938" src="assets/images/section/bg-service-3.jpg" alt="Image">
+                    <div class="img-item">
+                        <img loading="lazy" width="1440" height="938" src="assets/images/item/overlay.png" alt="Image">
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="s-header s-header-scroll">
+                    <h2 class="text-display-2 fw-semibold effectFade fadeUp">
+                        Recursos
+                    </h2>
+                </div>
+            </div>
+            <div class="container">
+                <div class="wrap-control position-relative">
+                    <div class="wg-service-2">
+                        <div class="main-image">
+                            <div class="image">
+                                <img loading="lazy" width="424" height="530" src="assets/nt/service/ntplay.jpg" alt="Image">
+                            </div>
+                            <div class="action tf-btn-2 cs-pointer">
+                                <i class="icon icon-arrow-long-right"></i>
+                            </div>
+                        </div>
+                        <div class="center">
+                            <h5 class="title">
+                                Streaming
+                            </h5>
+                            <p class="desc">
+                                Quatro apps para assistir. O NTPlay transforma lista M3U ou Xtream em um app de TV com EPG e 4K; o NTFlix fica só com filmes e séries; o NTuber junta YouTube, Spotify e rádio no mesmo menu.
+                            </p>
+                            <div class="br-line d-flex"></div>
+                            <ul class="tf-list vertical">
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Lista M3U e Xtream Codes
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Player 4K com EPG
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Filmes, séries e infantil
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> YouTube, Spotify e rádio
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Sincronização entre aparelhos
+                                </li>
+                            </ul>
+                            <a href="#workScroll" class="tf-btn">
+                                VER OS APPS
+                            </a>
+                        </div>
+                        <div class="image-simu">
+                        </div>
+                        <div class="image-2">
+                            <img loading="lazy" width="212" height="265" src="assets/nt/service/mini-flix.jpg" alt="Image">
+                        </div>
+                    </div>
+                    <div class="wg-service-2">
+                        <div class="main-image">
+                            <div class="image">
+                                <img loading="lazy" width="424" height="530" src="assets/nt/service/velar.jpg" alt="Image">
+                            </div>
+                            <div class="action tf-btn-2 cs-pointer">
+                                <i class="icon icon-arrow-long-right"></i>
+                            </div>
+                        </div>
+                        <div class="center">
+                            <h5 class="title">
+                                Navegação
+                            </h5>
+                            <p class="desc">
+                                Dois navegadores feitos para não te rastrear. O Velar Browser usa WebView2 no Windows e WebView no Android, com escudo por aba. O Lumen é Electron com adblock-rust e suspensão de abas paradas.
+                            </p>
+                            <div class="br-line d-flex"></div>
+                            <ul class="tf-list vertical">
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Bloqueio de anúncios e rastreadores
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Sem conta e sem telemetria
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Abas inativas suspensas
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Leitor e IA na tela inicial
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Windows e Android
+                                </li>
+                            </ul>
+                            <a href="#workScroll" class="tf-btn">
+                                VER OS APPS
+                            </a>
+                        </div>
+                        <div class="image-simu">
+                        </div>
+                        <div class="image-2">
+                            <img loading="lazy" width="212" height="265" src="assets/nt/service/mini-dns.jpg" alt="Image">
+                        </div>
+                    </div>
+                    <div class="wg-service-2">
+                        <div class="main-image">
+                            <div class="image">
+                                <img loading="lazy" width="424" height="530" src="assets/nt/service/call.jpg" alt="Image">
+                            </div>
+                            <div class="action tf-btn-2 cs-pointer">
+                                <i class="icon icon-arrow-long-left"></i>
+                            </div>
+                        </div>
+                        <div class="center">
+                            <h5 class="title">
+                                Utilitários
+                            </h5>
+                            <p class="desc">
+                                O que roda em segundo plano. O Velar DNS liga DoH no aparelho e bloqueia domínios de malware antes de a página abrir. O VelarCall usa a triagem oficial do Android para o telefone não tocar em telemarketing.
+                            </p>
+                            <div class="br-line d-flex"></div>
+                            <ul class="tf-list vertical">
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> DNS sobre HTTPS
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Cerca de 170 mil domínios bloqueados
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Só o DNS passa pelo túnel
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Bloqueio de telemarketing
+                                </li>
+                                <li class="letter-space--1">
+                                    <span class="text-primary">//</span> Decisão offline, no aparelho
+                                </li>
+                            </ul>
+                            <a href="#workScroll" class="tf-btn">
+                                VER OS APPS
+                            </a>
+                        </div>
+                        <div class="image-simu">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /Service -->
+        <!-- Process -->
+        <section class="section-process flat-spacing" id="dicas">
+            <div class="container">
+                <div class="s-header">
+                    <h2 class="title text-display-2 letter-space--3 fw-semibold effectFade fadeUp">
+                        Dicas
+                    </h2>
+                </div>
+                <div class="process-list">
+                    <div dir="ltr" class="swiper swiper-process">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide effectFade fadeUp no-div">
+                                <div class="wg-process">
+                                    <div class="bg-img">
+                                        <img loading="lazy" width="509" height="509" src="assets/images/item/bg-1.jpg" alt="Image">
+                                    </div>
+                                    <div class="content position-relative z-5">
+                                        <div class="img-icon">
+                                            <img loading="lazy" width="120" height="120" src="assets/images/item/process-1.png" alt="Image">
+                                        </div>
+
+                                        <div>
+                                            <h5 class="title letter-space--2">
+                                                <a href="#downloads" class="link">
+                                                    Instalar o APK
+                                                </a>
+                                            </h5>
+                                            <div class="br-line"></div>
+                                            <div class="bot">
+                                                <div class="img-item">
+                                                    <img loading="lazy" width="81" height="68" src="assets/images/item/S1.svg" alt="Image">
+                                                </div>
+                                                <p class="desc text-body-3 letter-space--1 text-white-64">
+                                                    Baixe o APK no celular ou na TV, libere fontes desconhecidas nas configurações e abra o arquivo. Se a TV não tiver navegador, use o Downloader com o link do repositório.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide effectFade fadeUp no-div">
+                                <div class="wg-process">
+                                    <div class="bg-img">
+                                        <img loading="lazy" width="509" height="509" src="assets/images/item/bg-1.jpg" alt="Image">
+                                    </div>
+                                    <div class="content position-relative z-5">
+                                        <div class="img-icon">
+                                            <img loading="lazy" width="120" height="120" src="assets/images/item/process-2.png" alt="Image">
+                                        </div>
+
+                                        <div>
+                                            <h5 class="title letter-space--2">
+                                                <a href="#downloads" class="link">
+                                                    Configurar a lista
+                                                </a>
+                                            </h5>
+                                            <div class="br-line"></div>
+                                            <div class="bot">
+                                                <div class="img-item">
+                                                    <img loading="lazy" width="81" height="68" src="assets/images/item/S2.svg" alt="Image">
+                                                </div>
+                                                <p class="desc text-body-3 letter-space--1 text-white-64">
+                                                    No NTPlay, abra Ajustes e depois Playlist. Cole a URL M3U ou os dados do Xtream Codes. A lista carrega em segundos e o EPG vem junto, sem precisar reiniciar.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-slide effectFade fadeUp no-div">
+                                <div class="wg-process">
+                                    <div class="bg-img">
+                                        <img loading="lazy" width="509" height="509" src="assets/images/item/bg-1.jpg" alt="Image">
+                                    </div>
+                                    <div class="content position-relative z-5">
+                                        <div class="img-icon">
+                                            <img loading="lazy" width="120" height="120" src="assets/images/item/process-3.png" alt="Image">
+                                        </div>
+
+                                        <div>
+                                            <h5 class="title letter-space--2">
+                                                <a href="#downloads" class="link">
+                                                    Passar para a TV
+                                                </a>
+                                            </h5>
+                                            <div class="br-line"></div>
+                                            <div class="bot">
+                                                <div class="img-item">
+                                                    <img loading="lazy" width="81" height="68" src="assets/images/item/S3.svg" alt="Image">
+                                                </div>
+                                                <p class="desc text-body-3 letter-space--1 text-white-64">
+                                                    No NTPlay-gree, gere o QR code no celular e leia com a TV. A lista e os favoritos passam sem digitar nada no controle remoto.
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="sw-dot-default tf-pag-nav justify-content-center d-xl-none"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /Process -->
+        <!-- About Me -->
+        <section class="section-about-me flat-spacing" id="aboutScroll">
+            <div class="s-img-bg">
+                <img loading="lazy" width="1440" height="906" src="assets/images/section/bg-about.jpg" alt="Background">
+            </div>
+            <div class="container position-relative z-5">
+                <div class="row">
+                    <div class="col-lg-5">
+                        <div class="col-left mb-lg-0">
+                            <div class="davies-video">
+                                <img class="video" src="assets/nt/about/ntplay.jpg" alt="NTPlay-gree no celular">
+                                <div class="overlay v1"></div>
+                                <div class="overlay mark-1"></div>
+                                <div class="overlay mark-2"></div>
+                            </div>
+                            <div class="signature">
+                                <img loading="lazy" width="111" height="40" src="assets/nt/logo/signature.png" alt="Image">
+                            </div>
+                            <div class="badget">
+                                <img loading="lazy" width="156" height="156" src="assets/nt/logo/badge.png" alt="Image">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="offset-lg-1 col-lg-6 offset-xl-2 col-xl-5">
+                        <div class="col-right">
+                            <h6 class="mini-title text-caption text-white-64">
+                                SOBRE
+                            </h6>
+                            <div class="text-color-change">
+                                <h5 class="desc letter-space--2 fw-normal ">
+                                    A NTApps reúne os apps que eu uso todo dia: um player de IPTV que virou o principal da casa,
+                                    dois navegadores sem rastreio e utilitários que a loja não resolve. Tudo no GitHub, sem
+                                    conta, sem anúncio e sem telemetria.
+                                </h5>
+                            </div>
+                            <div class="br-line"></div>
+                            <ul class="experience-list overflow-hidden">
+                                <li>Lançamentos</li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">NTPlay 2.0 — player 4K e sincronização</p>
+                                    <p class="exp_year">2026</p>
+                                </li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">Velar Browser 1.1.7 — WebView2 e escudo</p>
+                                    <p class="exp_year">2025</p>
+                                </li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">NTuber 1.1.2 — YouTube, Spotify e rádio</p>
+                                    <p class="exp_year">2025</p>
+                                </li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">Velar DNS — DoH e 170 mil domínios</p>
+                                    <p class="exp_year">2025</p>
+                                </li>
+                                <li class="effectFade fadeRight">
+                                    <p class="exp_name">Lumen — Electron com adblock-rust</p>
+                                    <p class="exp_year">2024</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Me -->
+        <!-- Tech Stack -->
+        <section class="section-tech-stack flat-spacing">
+            <div class="container">
+                <h6 class="mini-title text-caption text-white-64 text-center">
+                    TECNOLOGIA
+                </h6>
+            </div>
+            <ul class="tech-stack-list main-action-active">
+                <li class="wg-tech btn-active active">
+                    <div class="tech_text letter-space--2">
+                        <p class="h1 fw-normal">Kotlin</p>
+                        <h6 class="fw-normal">5 apps</h6>
+                    </div>
+                    <div class="infiniteSlide_tech_main">
+                        <div class="infiniteSlide infiniteSlide_tech" data-clone="5">
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Kotlin</p>
+                                    <h6 class="process fw-normal">5 apps</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/1.png" alt="Kotlin">
+                            </div>
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Kotlin</p>
+                                    <h6 class="process fw-normal">5 apps</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/1.png" alt="Kotlin">
+                            </div>
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Kotlin</p>
+                                    <h6 class="process fw-normal">5 apps</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/1.png" alt="Kotlin">
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="wg-tech btn-active">
+                    <div class="tech_text letter-space--2">
+                        <p class="h1 fw-normal">Electron</p>
+                        <h6 class="fw-normal">2 apps</h6>
+                    </div>
+                    <div class="infiniteSlide_tech_main">
+                        <div class="infiniteSlide infiniteSlide_tech" data-clone="5">
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Electron</p>
+                                    <h6 class="process fw-normal">2 apps</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/2.png" alt="Electron">
+                            </div>
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Electron</p>
+                                    <h6 class="process fw-normal">2 apps</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/2.png" alt="Electron">
+                            </div>
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Electron</p>
+                                    <h6 class="process fw-normal">2 apps</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/2.png" alt="Electron">
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="wg-tech btn-active">
+                    <div class="tech_text letter-space--2">
+                        <p class="h1 fw-normal">Rust</p>
+                        <h6 class="fw-normal">1 app</h6>
+                    </div>
+                    <div class="infiniteSlide_tech_main">
+                        <div class="infiniteSlide infiniteSlide_tech" data-clone="5">
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Rust</p>
+                                    <h6 class="process fw-normal">1 app</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/3.png" alt="Rust">
+                            </div>
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Rust</p>
+                                    <h6 class="process fw-normal">1 app</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/3.png" alt="Rust">
+                            </div>
+                            <div class="app_name">
+                                <div class="tech_text letter-space--2">
+                                    <p class="h1 text">Rust</p>
+                                    <h6 class="process fw-normal">1 app</h6>
+                                </div>
+                            </div>
+                            <div class="app_icon">
+                                <img loading="lazy" width="136" height="68" src="assets/nt/tech/3.png" alt="Rust">
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </section>
+        <!-- /Tech Stack -->
+        <!-- Brand -->
+        <div class="section-brand flat-spacing">
+            <div class="container">
+                <h6 class="mini-title text-caption text-white-64 text-center">
+                    COMPATÍVEL COM
+                </h6>
+                <div class="brand-list">
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="138" height="40" src="assets/nt/brand/1.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="150" height="34" src="assets/nt/brand/2.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="170" height="34" src="assets/nt/brand/3.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="120" height="34" src="assets/nt/brand/4.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="150" height="34" src="assets/nt/brand/5.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="140" height="34" src="assets/nt/brand/6.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="100" height="34" src="assets/nt/brand/7.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="110" height="34" src="assets/nt/brand/8.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="170" height="30" src="assets/nt/brand/9.svg" alt="Plataforma">
+                    </a>
+                    <a href="#downloads" class="img-brand">
+                        <img loading="lazy" width="130" height="36" src="assets/nt/brand/10.svg" alt="Plataforma">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- /Brand -->
+        <!-- Award -->
+        <section class="section-award flat-spacing">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5 ms-auto">
+                        <div class="col-right">
+                            <h6 class="mini-title text-caption text-white-64">
+                                MARCOS
+                            </h6>
+                            <h5 class="fw-normal letter-space--2 text-color-change">
+                                Desde 2024 os apps saem do GitHub direto para a TV e o computador. Cada versão resolve um problema
+                                real de quem usa, e o código fica aberto para quem quiser conferir.
+                            </h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-5">
+                        <div class="col-left">
+                            <p class="desc text-white-64 mini-title">
+                                34 releases publicados. <br>
+                                8 apps. 4 plataformas.
+                            </p>
+                            <div dir="ltr" class="swiper tf-swiper" data-preview="3" data-tablet="3" data-mobile="3" data-mobile-sm="3"
+                                data-loop="true" data-auto="true" data-delay="1000" data-speed="1000" data-direction="vertical" data-space="4">
+                                <div class="swiper-wrapper">
+                                    <!-- item 1 -->
+                                    <div class="swiper-slide">
+                                        <div class="award-item h4 letter-space--2">
+                                            NTPlay
+                                            <span class="text-body-1 letter-space--1">x8</span>
+                                        </div>
+                                    </div>
+                                    <!-- item 2 -->
+                                    <div class="swiper-slide">
+                                        <div class="award-item h4 letter-space--2">
+                                            Velar Browser
+                                            <span class="text-body-1 letter-space--1">x6</span>
+                                        </div>
+                                    </div>
+                                    <!-- item 3 -->
+                                    <div class="swiper-slide">
+                                        <div class="award-item h4 letter-space--2">
+                                            Velar DNS
+                                            <span class="text-body-1 letter-space--1">x5</span>
+                                        </div>
+                                    </div>
+                                    <!-- item 1 -->
+                                    <div class="swiper-slide">
+                                        <div class="award-item h4 letter-space--2">
+                                            NTPlay
+                                            <span class="text-body-1 letter-space--1">x8</span>
+                                        </div>
+                                    </div>
+                                    <!-- item 2 -->
+                                    <div class="swiper-slide">
+                                        <div class="award-item h4 letter-space--2">
+                                            Velar Browser
+                                            <span class="text-body-1 letter-space--1">x6</span>
+                                        </div>
+                                    </div>
+                                    <!-- item 3 -->
+                                    <div class="swiper-slide">
+                                        <div class="award-item h4 letter-space--2">
+                                            Velar DNS
+                                            <span class="text-body-1 letter-space--1">x5</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wrap-flip-image flat-spacing">
+                <div class="container">
+                    <div class="flip-image-list gsap-anime-2">
+                        <div class="flip-image">
+                            <img loading="lazy" width="300" height="300" src="assets/nt/award/1.jpg" alt="Image">
+                        </div>
+                        <div class="flip-image">
+                            <img loading="lazy" width="300" height="300" src="assets/nt/award/2.jpg" alt="Image">
+                        </div>
+                        <div class="flip-image">
+                            <img loading="lazy" width="300" height="300" src="assets/nt/award/3.jpg" alt="Image">
+                        </div>
+                        <div class="flip-image">
+                            <img loading="lazy" width="300" height="300" src="assets/nt/award/4.jpg" alt="Image">
+                        </div>
+                        <div class="flip-image">
+                            <img loading="lazy" width="300" height="300" src="assets/nt/award/5.jpg" alt="Image">
+                        </div>
+                        <div class="flip-image">
+                            <img loading="lazy" width="300" height="300" src="assets/nt/award/6.jpg" alt="Image">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /Award -->
+        <!-- Testimonial -->
+        <section class="section-testimonial flat-spacing tf-btn-swiper-main">
+            <h6 class="mini-title text-caption text-white-64 text-center">
+                O QUE TEM DENTRO
+            </h6>
+            <div dir="ltr" class="swiper tf-swiper swiper-testimonial" data-preview="2.59" data-tablet="2.2" data-mobile-sm="1.5" data-mobile="1.2"
+                data-loop="true" data-center="true" data-space-lg="40" data-space-md="30" data-space="15" data-init="1">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-v01">
+                            <div class="tes-author">
+                                <div class="author_image">
+                                    <img loading="lazy" width="437" height="328" src="assets/nt/tes/1.jpg" alt="NTPlay">
+                                </div>
+                                <div class="author_info">
+                                    <h6 class="info__name text-body-1 letter-space--1">NTPlay</h6>
+                                    <p class="info__duty">IPTV · Android TV, Android e Windows</p>
+                                </div>
+                            </div>
+                            <div class="br-line"></div>
+                            <p class="tes-text text-body-1">
+                                “Lista M3U ou Xtream, EPG, 4K e sincronização. É o app que abre primeiro na TV e o último a fechar.”
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-v01">
+                            <div class="tes-author">
+                                <div class="author_image">
+                                    <img loading="lazy" width="437" height="328" src="assets/nt/tes/2.jpg" alt="Velar Browser">
+                                </div>
+                                <div class="author_info">
+                                    <h6 class="info__name text-body-1 letter-space--1">Velar Browser</h6>
+                                    <p class="info__duty">Navegador · Windows e Android</p>
+                                </div>
+                            </div>
+                            <div class="br-line"></div>
+                            <p class="tes-text text-body-1">
+                                “WebView2 com escudo por aba, contador de bloqueios e IA na tela inicial. Sem conta e sem telemetria.”
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-v01">
+                            <div class="tes-author">
+                                <div class="author_image">
+                                    <img loading="lazy" width="437" height="328" src="assets/nt/tes/3.jpg" alt="Velar DNS">
+                                </div>
+                                <div class="author_info">
+                                    <h6 class="info__name text-body-1 letter-space--1">Velar DNS</h6>
+                                    <p class="info__duty">DNS · Android 6+</p>
+                                </div>
+                            </div>
+                            <div class="br-line"></div>
+                            <p class="tes-text text-body-1">
+                                “DoH ligado em um toque e cerca de 170 mil domínios de malware e phishing bloqueados antes da página abrir.”
+                            </p>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-v01">
+                            <div class="tes-author">
+                                <div class="author_image">
+                                    <img loading="lazy" width="437" height="328" src="assets/nt/tes/4.jpg" alt="VelarCall">
+                                </div>
+                                <div class="author_info">
+                                    <h6 class="info__name text-body-1 letter-space--1">VelarCall</h6>
+                                    <p class="info__duty">Chamadas · Android 10+</p>
+                                </div>
+                            </div>
+                            <div class="br-line"></div>
+                            <p class="tes-text text-body-1">
+                                “Triagem oficial do Android: telemarketing, número oculto e golpe não chegam a tocar o telefone.”
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="group-btn-slider">
+                    <div class="nav-prev-swiper lh-1">
+                        <i class="icon icon-arrow-caret-left fs-8"></i>
+                    </div>
+                    <div class="sw-dot-default tf-sw-pagination"></div>
+                    <div class="nav-next-swiper lh-1">
+                        <i class="icon icon-arrow-caret-right fs-8"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="indicator-wrap flat-spacing">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="wg-indicator mb-md-0">
+                                <p class="indicate-title text-body-1">
+                                    <span class="text-primary">//</span> Apps publicados
+                                </p>
+                                <p class="indicate-counter wg-counter text-display-1 fw-medium">
+                                    <span class="odometer" data-number="8">8</span> <span class="text-primary">+</span>
+                                </p>
+                                <p class="indicate-sub">
+                                    Oito apps no GitHub,<br>
+                                    todos com release
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="wg-indicator mb-md-0">
+                                <p class="indicate-title text-body-1">
+                                    <span class="text-primary">//</span> Plataformas
+                                </p>
+                                <p class="indicate-counter wg-counter text-display-1 fw-medium">
+                                    <span class="odometer" data-number="4">4</span> <span class="text-primary">+</span>
+                                </p>
+                                <p class="indicate-sub">
+                                    Android TV, Android,<br>
+                                    Windows e Web
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="wg-indicator mb-0">
+                                <p class="indicate-title text-body-1">
+                                    <span class="text-primary">//</span> Grátis
+                                </p>
+                                <p class="indicate-counter wg-counter text-display-1 fw-medium">
+                                    <span class="odometer" data-number="100">100</span> <span class="text-primary">%</span>
+                                </p>
+                                <p class="indicate-sub">
+                                    Sem conta, sem anúncio<br>
+                                    e sem assinatura
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-img-item">
+                <img loading="lazy" width="1440" height="800" src="assets/images/item/grid.png" alt="Image">
+            </div>
+        </section>
+        <!-- /Testimonial -->
+        <!-- Pricing -->
+        <section class="section-pricing flat-spacing flat-animate-tab" id="downloads">
+            <div class="bg-img">
+                <img loading="lazy" width="1440" height="1081" src="assets/images/item/bg-4.png" alt="Image">
+            </div>
+            <div class="container">
+                <div class="s-header justify-content-center">
+                    <h2 class="text-display-2 letter-space--3 effectFade fadeUp">
+                        Baixar
+                    </h2>
+                </div>
+                <ul class="pricing-tab_btn" role="tablist">
+                    <li class="nav-tab-item" role="presentation">
+                        <a href="#monthly" data-bs-toggle="tab" class="tf-btn-tab fw-medium letter-space--1 active">
+                            <span class="dot-active"></span>
+                            Android
+                        </a>
+                    </li>
+                    <li class="nav-tab-item" role="presentation">
+                        <a href="#annual" data-bs-toggle="tab" class="tf-btn-tab fw-medium letter-space--1">
+                            <span class="dot-active"></span>
+                            <span>
+                                Desktop - <span class="text-primary">Grátis</span>
+                            </span>
+                        </a>
+                    </li>
+                </ul>
+                <div class="tab-content">
+                    <div class="tab-pane active show" id="monthly" role="tabpanel">
+                        <div class="tf-grid-layout md-col-2 lg-col-3">
+                            <div class="wg-plan">
+                                <div class="br-line"></div>
+                                <p class="plan-name letter-space--1 fw-medium">NTPlay</p>
+                                <h4 class="plan-price">
+                                    GRÁTIS <span class="text-body-2 fw-normal text-white-64 letter-space--1">/apk</span>
+                                </h4>
+                                <p class="plan-desc text-white-64">
+                                    Player IPTV para Android TV e celular, com lista M3U ou Xtream Codes.
+                                </p>
+                                <a href="https://github.com/NataNpg/NTPlay/releases" target="_blank" rel="noopener" class="btn-action tf-btn style-troke w-100">
+                                    <span class="text-caption fw-medium">BAIXAR</span>
+                                </a>
+                                <ul class="benefit-list tf-list vertical">
+                                    <li class="benefit_title text-white-64">O que vem:</li>
+                                    <li><span>//</span> Android TV 7+ e celular</li>
+                                    <li><span>//</span> Lista M3U e Xtream</li>
+                                    <li><span>//</span> EPG e player 4K</li>
+                                    <li><span>//</span> Sincronização entre aparelhos</li>
+                                    <li><span>//</span> Sem login</li>
+                                </ul>
+                            </div>
+                            <div class="wg-plan style-2">
+                                <div class="bg-img bg-img_1 d-xl-block"></div>
+                                <div class="bg-img bg-img_2">
+                                    <img loading="lazy" width="416" height="625" src="assets/images/item/bg-2.png" alt="Image">
+                                </div>
+                                <div class="br-line bg-primary"></div>
+                                <p class="plan-name letter-space--1 fw-medium">Velar DNS</p>
+                                <h4 class="plan-price">
+                                    GRÁTIS <span class="text-body-2 fw-normal text-white-64 letter-space--1">/apk</span>
+                                </h4>
+                                <p class="plan-desc text-white-64">
+                                    Liga DNS sobre HTTPS e bloqueia domínios de malware e phishing.
+                                </p>
+                                <a href="https://github.com/Velar-Labs/velar-dns/releases/latest/download/velar-dns.apk" target="_blank" rel="noopener" class="btn-action tf-btn style-fill w-100 animate-btn animate-dark">
+                                    <span class="text-caption fw-medium">BAIXAR</span>
+                                </a>
+                                <ul class="benefit-list tf-list vertical">
+                                    <li class="benefit_title text-white-64">O que vem:</li>
+                                    <li><span class="text-primary">//</span> Android 6+ e Android TV</li>
+                                    <li><span class="text-primary">//</span> DoH nativo</li>
+                                    <li><span class="text-primary">//</span> Cerca de 170 mil domínios</li>
+                                    <li><span class="text-primary">//</span> Só o DNS passa pelo túnel</li>
+                                    <li><span class="text-primary">//</span> Funciona offline</li>
+                                </ul>
+                            </div>
+                            <div class="wg-plan style-2">
+                                <div class="bg-img bg-img_1"></div>
+                                <div class="br-line bg-white"></div>
+                                <p class="plan-name letter-space--1 fw-medium">VelarCall</p>
+                                <h4 class="plan-price">
+                                    GRÁTIS <span class="text-body-2 fw-normal text-white-64 letter-space--1">/apk</span>
+                                </h4>
+                                <p class="plan-desc text-white-64">
+                                    Bloqueia telemarketing, número oculto e golpe antes de o telefone tocar.
+                                </p>
+                                <a href="https://github.com/Velar-Labs/velar-call/releases/latest" target="_blank" rel="noopener" class="btn-action tf-btn style-fill-white w-100 animate-btn animate-dark">
+                                    <span class="text-caption fw-medium">BAIXAR</span>
+                                </a>
+                                <ul class="benefit-list tf-list vertical">
+                                    <li class="benefit_title text-white-64">O que vem:</li>
+                                    <li><span>//</span> Android 10+</li>
+                                    <li><span>//</span> Triagem oficial do Android</li>
+                                    <li><span>//</span> Números ocultos</li>
+                                    <li><span>//</span> Decisão no aparelho</li>
+                                    <li><span>//</span> Sem conta</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane" id="annual" role="tabpanel">
+                        <div class="tf-grid-layout md-col-2 lg-col-3">
+                            <div class="wg-plan">
+                                <div class="br-line"></div>
+                                <p class="plan-name letter-space--1 fw-medium">Velar Browser</p>
+                                <h4 class="plan-price">
+                                    v1.1.7 <span class="text-body-2 fw-normal text-white-64 letter-space--1">/windows</span>
+                                </h4>
+                                <p class="plan-desc text-white-64">
+                                    Navegador com WebView2, escudo por aba e IA na tela inicial.
+                                </p>
+                                <a href="https://github.com/Velar-Labs/Velar-Browser/releases/tag/v1.1.7" target="_blank" rel="noopener" class="btn-action tf-btn style-troke w-100">
+                                    <span class="text-caption fw-medium">BAIXAR</span>
+                                </a>
+                                <ul class="benefit-list tf-list vertical">
+                                    <li class="benefit_title text-white-64">O que vem:</li>
+                                    <li><span>//</span> Windows 10+ e Android</li>
+                                    <li><span>//</span> WebView2 e WebView</li>
+                                    <li><span>//</span> Bloqueio de anúncios</li>
+                                    <li><span>//</span> Contador por aba</li>
+                                    <li><span>//</span> Sem telemetria</li>
+                                </ul>
+                            </div>
+                            <div class="wg-plan style-2">
+                                <div class="bg-img bg-img_1 d-xl-block"></div>
+                                <div class="bg-img bg-img_2">
+                                    <img loading="lazy" width="416" height="625" src="assets/images/item/bg-2.png" alt="Image">
+                                </div>
+                                <div class="br-line bg-primary"></div>
+                                <p class="plan-name letter-space--1 fw-medium">Lumen</p>
+                                <h4 class="plan-price">
+                                    CÓDIGO <span class="text-body-2 fw-normal text-white-64 letter-space--1">/windows</span>
+                                </h4>
+                                <p class="plan-desc text-white-64">
+                                    Electron com adblock-rust, abas suspensas e skip de anúncio no YouTube.
+                                </p>
+                                <a href="https://github.com/NataNpg/Navegador--Lumen" target="_blank" rel="noopener" class="btn-action tf-btn style-fill w-100 animate-btn animate-dark">
+                                    <span class="text-caption fw-medium">VER CÓDIGO</span>
+                                </a>
+                                <ul class="benefit-list tf-list vertical">
+                                    <li class="benefit_title text-white-64">O que vem:</li>
+                                    <li><span class="text-primary">//</span> Windows e Linux</li>
+                                    <li><span class="text-primary">//</span> Electron</li>
+                                    <li><span class="text-primary">//</span> adblock-rust</li>
+                                    <li><span class="text-primary">//</span> Abas inativas suspensas</li>
+                                    <li><span class="text-primary">//</span> Distribuído como código</li>
+                                </ul>
+                            </div>
+                            <div class="wg-plan style-2">
+                                <div class="bg-img bg-img_1"></div>
+                                <div class="br-line bg-white"></div>
+                                <p class="plan-name letter-space--1 fw-medium">NTPlay PC</p>
+                                <h4 class="plan-price">
+                                    GRÁTIS <span class="text-body-2 fw-normal text-white-64 letter-space--1">/windows</span>
+                                </h4>
+                                <p class="plan-desc text-white-64">
+                                    O player do NTPlay para o computador, com a mesma lista da TV.
+                                </p>
+                                <a href="https://github.com/NataNpg/NTPlay/releases/tag/pc-latest" target="_blank" rel="noopener" class="btn-action tf-btn style-fill-white w-100 animate-btn animate-dark">
+                                    <span class="text-caption fw-medium">BAIXAR</span>
+                                </a>
+                                <ul class="benefit-list tf-list vertical">
+                                    <li class="benefit_title text-white-64">O que vem:</li>
+                                    <li><span>//</span> Windows 10+</li>
+                                    <li><span>//</span> Lista M3U e Xtream</li>
+                                    <li><span>//</span> EPG e 4K</li>
+                                    <li><span>//</span> Sincronização</li>
+                                    <li><span>//</span> Sem login</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /Pricing -->
+        <!-- Faq -->
+        <section class="section-faq flat-spacing">
+            <div class="container">
+                <div class="s-header d-block">
+                    <h2 class="text-display-2 letter-space--3 text-center effectFade fadeUp">
+                        Dicas e <br>
+                        dúvidas
+                    </h2>
+                </div>
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <div class="accordion-faq_list" id="accordion-faq_list">
+                            <div class="accordion-faq_item" role="presentation">
+                                <div class="accordion-action text-body-1 letter-space--1 fw-medium " data-bs-target="#faq-1" role="button"
+                                    data-bs-toggle="collapse" aria-controls="faq-1" aria-expanded="true">
+                                    <span class="accordion-order">01</span>
+                                    <p class="accordion-text">Como instalo um APK na TV?</p>
+                                    <div class="ic-wrap d-flex">
+                                        <i class="icon icon-arrow-caret-down fs-10"></i>
+                                    </div>
+                                </div>
+                                <div id="faq-1" class="collapse show" data-bs-parent="#accordion-faq_list">
+                                    <p class="accordion-content">
+                                        Baixe o APK pelo Downloader ou leve em um pendrive, libere fontes desconhecidas nas configurações do Android TV e abra o arquivo. Instala como qualquer outro app.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-faq_item" role="presentation">
+                                <div class="accordion-action text-body-1 letter-space--1 fw-medium collapsed" data-bs-target="#faq-2" role="button"
+                                    data-bs-toggle="collapse" aria-controls="faq-2" aria-expanded="false">
+                                    <span class="accordion-order">02</span>
+                                    <p class="accordion-text">Preciso de conta ou assinatura?</p>
+                                    <div class="ic-wrap d-flex">
+                                        <i class="icon icon-arrow-caret-down fs-10"></i>
+                                    </div>
+                                </div>
+                                <div id="faq-2" class="collapse" data-bs-parent="#accordion-faq_list">
+                                    <p class="accordion-content">
+                                        Não. Nenhum app pede login, cobra assinatura ou mostra anúncio. O NTPlay usa a sua lista M3U ou Xtream, e os utilitários funcionam offline.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-faq_item" role="presentation">
+                                <div class="accordion-action text-body-1 letter-space--1 fw-medium collapsed" data-bs-target="#faq-3" role="button"
+                                    data-bs-toggle="collapse" aria-controls="faq-3" aria-expanded="false">
+                                    <span class="accordion-order">03</span>
+                                    <p class="accordion-text">O NTPlay roda em quais aparelhos?</p>
+                                    <div class="ic-wrap d-flex">
+                                        <i class="icon icon-arrow-caret-down fs-10"></i>
+                                    </div>
+                                </div>
+                                <div id="faq-3" class="collapse" data-bs-parent="#accordion-faq_list">
+                                    <p class="accordion-content">
+                                        Android TV, celular Android e Windows. A versão de PC fica em releases/tag/pc-latest e a de celular em NTPlay-Celular.apk, no repositório.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-faq_item" role="presentation">
+                                <div class="accordion-action text-body-1 letter-space--1 fw-medium collapsed" data-bs-target="#faq-4" role="button"
+                                    data-bs-toggle="collapse" aria-controls="faq-4" aria-expanded="false">
+                                    <span class="accordion-order">04</span>
+                                    <p class="accordion-text">O que o Velar DNS faz na prática?</p>
+                                    <div class="ic-wrap d-flex">
+                                        <i class="icon icon-arrow-caret-down fs-10"></i>
+                                    </div>
+                                </div>
+                                <div id="faq-4" class="collapse" data-bs-parent="#accordion-faq_list">
+                                    <p class="accordion-content">
+                                        Liga DNS sobre HTTPS no aparelho e bloqueia cerca de 170 mil domínios de malware e phishing. Só as consultas DNS entram no túnel; vídeo e download seguem direto.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-faq_item" role="presentation">
+                                <div class="accordion-action text-body-1 letter-space--1 fw-medium collapsed" data-bs-target="#faq-5" role="button"
+                                    data-bs-toggle="collapse" aria-controls="faq-5" aria-expanded="false">
+                                    <span class="accordion-order">05</span>
+                                    <p class="accordion-text">Os apps são open source?</p>
+                                    <div class="ic-wrap d-flex">
+                                        <i class="icon icon-arrow-caret-down fs-10"></i>
+                                    </div>
+                                </div>
+                                <div id="faq-5" class="collapse" data-bs-parent="#accordion-faq_list">
+                                    <p class="accordion-content">
+                                        Sim. O código e os releases ficam no GitHub, em NataNpg e Velar Labs. O Lumen é distribuído só como código, sem binário pronto.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /Faq -->
+        <!-- CTA -->
+        <section class="section-cta flat-spacing" id="contactScroll">
+            <div class="bg-img">
+                <img loading="lazy" width="1440" height="1081" src="assets/images/item/bg-3.png" alt="Image">
+            </div>
+            <div class="s-header d-block">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-2 offset-lg-2 col-lg-2">
+                            <div class="col-left">
+                                <a href="index.html" class="logo-custom">
+                                    <div class="logo-site-sv">
+                                        <svg width="34" height="41" viewBox="0 0 34 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <rect x="0" y="0" width="34" height="41" rx="8" fill="#07C42C"/>
+                                            <path d="M9 30V11h4.6l9.2 12.1V11H27v19h-4.4L13.3 17.8V30H9z" fill="#04150A"/>
+                                        </svg>
+                                    </div>
+                                    <span class="line-vertical left"></span>
+                                    <span class="line-vertical right"></span>
+                                    <span class="line-horizontal top"></span>
+                                    <span class="line-horizontal bottom"></span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-10 col-lg-6">
+                            <h2 class="text-display-2 letter-space--3 text-end effectFade fadeUp">
+                                Pronto para <br>
+                                instalar?
+                            </h2>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-8 mx-auto">
+                        <form class="form-cta">
+                            <div class="form-content">
+                                <div class="tf-grid-layout sm-col-2">
+                                    <fieldset class="tf-field">
+                                        <input class="tf-input" type="text" placeholder required>
+                                        <label class="tf-lable">Nome <span class="text-primary">*</span></label>
+                                    </fieldset>
+                                    <fieldset class="tf-field">
+                                        <input class="tf-input" type="email" placeholder required>
+                                        <label class="tf-lable">Email <span class="text-primary">*</span></label>
+                                    </fieldset>
+                                </div>
+                                <div class="tf-grid-layout sm-col-2">
+                                    <div class="nc-wrap">
+                                        <p class="select-label fs-14 text-white-64 d-sm-none">Escolha uma opção <span class="text-primary">*</span></p>
+                                        <div class="nice-select">
+                                            <span class="current letter-space--1">Qual app</span>
+                                            <ul class="list">
+                                                <li class="option disabled">
+                                                    -- Escolha uma opção --
+                                                </li>
+                                                <li class="option">
+                                                    NTPlay
+                                                </li>
+                                                <li class="option">
+                                                    Velar Browser
+                                                </li>
+                                                <li class="option">
+                                                    Velar DNS
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div class="nc-wrap">
+                                        <p class="select-label fs-14 text-white-64 d-sm-none">Escolha o sistema <span class="text-primary">*</span>
+                                        </p>
+                                        <div class="nice-select">
+                                            <span class="current letter-space--1">Sistema</span>
+                                            <ul class="list">
+                                                <li class="option disabled">
+                                                    -- Escolha o sistema --
+                                                </li>
+                                                <li class="option">
+                                                    Android
+                                                </li>
+                                                <li class="option">
+                                                    Windows
+                                                </li>
+                                                <li class="option">
+                                                    Android TV
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <fieldset class="tf-field">
+                                    <input class="tf-input" type="text" placeholder required>
+                                    <label class="tf-lable">Sua dúvida</label>
+                                </fieldset>
+                            </div>
+                            <div class="form-action">
+                                <button type="submit" class="tf-btn">
+                                    <span class="text-caption">ENVIAR</span>
+                                </button>
+                                <p class="text-body-1">
+                                    fale com a gente - <a href="https://github.com/NataNpg" target="_blank" rel="noopener" class="text-primary">github.com/NataNpg</a>
+                                </p>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- /CTA -->
+        <!-- Footer -->
+        <footer class="tf-footer">
+            <div class="container">
+                <div class="br-line"></div>
+            </div>
+            <div class="footer-inner">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <p class="title text-has-dot text-caption fw-medium mb-md-0">
+                                <span class="br-dot"></span>
+                                APPS GRATUITOS
+                            </p>
+                        </div>
+                        <div class="col-6 col-sm-2 col-md-1">
+                            <p class="footer-heading text-caption fw-medium text-white-64">
+                                SITEMAP
+                            </p>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-3">
+                            <ul class="footer-menu-list mb-sm-0">
+                                <li><a href="#aboutScroll" class="link letter-space--2 h5">Sobre</a></li>
+                                <li><a href="#workScroll" class="link letter-space--2 h5">Apps</a></li>
+                                <li><a href="#serviceScroll" class="link letter-space--2 h5">Recursos</a></li>
+                                <li><a href="#downloads" class="link letter-space--2 h5">Download</a></li>
+                            </ul></ul>
+                        </div>
+                        <div class="col-6 col-sm-2 col-md-1">
+                            <p class="footer-heading text-caption fw-medium text-white-64">
+                                SOCIALS
+                            </p>
+                        </div>
+                        <div class="col-6 col-sm-4 col-md-3">
+                            <ul class="footer-menu-list mb-0">
+                                <li><a href="https://github.com/NataNpg" target="_blank" rel="noopener" class="link letter-space--2 h5">GitHub NataNpg</a></li>
+                                <li><a href="https://github.com/Velar-Labs" target="_blank" rel="noopener" class="link letter-space--2 h5">GitHub Velar Labs</a></li>
+                                <li><a href="https://github.com/NataNpg/NTPlay/releases" target="_blank" rel="noopener" class="link letter-space--2 h5">Releases</a></li>
+                            </ul></ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container">
+                    <div class="img-agency">
+                        <img class="effectFade fadeZoom" loading="lazy" width="1293" height="269" src="assets/nt/logo/wordmark.png" alt="Image">
+                    </div>
+                    <div class="bottom">
+                        <p class="text-nocopy text-caption fw-medium letter-space--1">
+                            © 2026 NTAPPS
+                        </p>
+                        <a href="#" class="action-go-top tf-link-icon link text-caption fw-medium letter-space--1">
+                            BACK TO TOP
+                            <i class="icon icon-arrow-long-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- /Footer -->
+    </main>
+    <!-- Mobile Menu -->
+    <div class="offcanvas-menu">
+        <div class="offcanvas-content">
+            <div class="container h-100">
+                <div class="offcanvas-content_wrapin">
+                    <div class="canvas_head">
+                        <a href="index.html" class="logo-site">
+                            <img class="logo-mark" src="assets/nt/logo/mark.svg" alt="NTApps" width="34" height="41">
+                        </a>
+                        <div class="btn-mobile-menu close-mb-menu text-caption link">
+                            <i class="icon icon-close"></i>
+                            CLOSE
+                        </div>
+                    </div>
+                    <div class="canvas_center">
+                        <ul class="nav-ul-mb">
+                            <li>
+                                <div class="item close-mb-menu">
+                                    <a href="#workScroll" class="mb-menu-link text-display-1">
+                                        <span class="text">Apps</span>
+                                        <div class="infiniteSlide_text_main">
+                                            <div class="infiniteSlide infiniteSlide_text" data-clone="5">
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver apps
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver apps
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver apps
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item close-mb-menu">
+                                    <a href="#serviceScroll" class="mb-menu-link text-display-1">
+                                        <span class="text">Recursos</span>
+                                        <div class="infiniteSlide_text_main">
+                                            <div class="infiniteSlide infiniteSlide_text" data-clone="5">
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver recursos
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver recursos
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver recursos
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item close-mb-menu">
+                                    <a href="#dicas" class="mb-menu-link text-display-1">
+                                        <span class="text">Dicas</span>
+                                        <div class="infiniteSlide_text_main">
+                                            <div class="infiniteSlide infiniteSlide_text" data-clone="5">
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver dicas
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver dicas
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Ver dicas
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item close-mb-menu">
+                                    <a href="#downloads" class="mb-menu-link text-display-1">
+                                        <span class="text">Download</span>
+                                        <div class="infiniteSlide_text_main">
+                                            <div class="infiniteSlide infiniteSlide_text" data-clone="5">
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Baixar
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Baixar
+                                                </p>
+                                                <p class="text-body-2 letter-space--1">
+                                                    <span class="text-primary">//</span> Baixar
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="canvas_foot">
+                        <div class="left">
+                            <a href="https://github.com/NataNpg" target="_blank" rel="noopener" class="link text-caption">GITHUB.COM/NATANPG</a>
+                            <p class="text-caption">
+                                BRT <span class="clock"></span>
+                            </p>
+                        </div>
+                        <div class="right">
+                            <a href="#" class="tf-link-icon text-caption link">
+                                <i class="icon icon-arrow-top-right"></i>
+                                GITHUB
+                            </a>
+                            <a href="#" class="tf-link-icon text-caption link">
+                                <i class="icon icon-arrow-top-right"></i>
+                                VELAR LABS
+                            </a>
+                            <a href="#" class="tf-link-icon text-caption link">
+                                <i class="icon icon-arrow-top-right"></i>
+                                RELEASES
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- /Mobile Menu -->
+    <!-- Setting Color -->
+    <div class="offcanvas offcanvas-end offcanvas-color" id="settingColorMenu">
+        <div class="offcanvas-content">
+            <span class="icon-close-popup" data-bs-dismiss="offcanvas">
+                <i class="icon-close"></i>
+            </span>
+            <div class="canvas-header">
+                <h3 class="fw-semibold">Aparência</h3>
+            </div>
+            <div class="canvas-body">
+                <h6 class="title fw-semibold">CORES</h6>
+                <div class="settings-color list-choose">
+                    <button type="button" class="choose-item link-no-action active"></button>
+                    <button type="button" class="choose-item link-no-action"></button>
+                    <button type="button" class="choose-item link-no-action"></button>
+                    <button type="button" class="choose-item link-no-action"></button>
+                    <button type="button" class="choose-item link-no-action"></button>
+                    <button type="button" class="choose-item link-no-action"></button>
+                    <button type="button" class="choose-item link-no-action"></button>
+                    <button type="button" class="choose-item link-no-action"></button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- /Setting Color -->
+
+    <!-- Javascript -->
+    <script src="assets/js/jquery.min.js"></script>
+
+    <script src="assets/js/bootstrap.min.js"></script>
+
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/odometer.min.js"></script>
+    <script src="assets/js/carousel.js"></script>
+    <script src="assets/js/infinityslide.js"></script>
+    <script src="assets/js/ScrollSmooth.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/SplitText.min.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/ScrollToPlugin.min.js"></script>
+    <script src="assets/js/gsapAnimation.js"></script>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
