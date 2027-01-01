@@ -1,6 +1,6 @@
 /* NTApps — overrides on top of the Davies template.
-   Only what the content swap needs: the logo mark and the about image.
-   Everything else stays exactly as the template ships it. */
+   Brand swap (logo, about image, app names) plus the accessibility pieces the
+   template never shipped: skip link, focus ring, reduced motion. */
 
 .logo-site {
   display: inline-flex;
@@ -40,5 +40,49 @@
   white-space: nowrap;
   font-size: clamp(28px, 5.3vw, 64px);
   line-height: clamp(34px, 5.6vw, 70px);
+}
+
+/* the hero wordmark is the page's h1: keep the template's display sizing */
+.section-hero-v1 .davies-large h1 {
+  margin: 0;
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  letter-spacing: inherit;
+}
+
+/* keyboard: the template ships no focus ring at all */
+.skip-link {
+  z-index: 2000;
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #07C42C;
+  color: #04150A;
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+.accordion-action:focus-visible,
+.nice-select:focus-visible {
+  outline: 2px solid #07C42C;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .effectFade,
+  .flip-image,
+  .swiper-slide,
+  .tf-btn,
+  .wg-feature-v01 img {
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
 
