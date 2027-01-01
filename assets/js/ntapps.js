@@ -59,6 +59,33 @@
         });
     }
 
+    /* Baixar: nobody types a GitHub URL with a TV remote, so the Downloader
+       list lets the visitor copy each APK link with one click instead. */
+    var $dlLinks = $(".dl-links");
+    if ($dlLinks.length) {
+        $dlLinks.on("click", ".dl-copy", function () {
+            var $btn = $(this);
+            var url = $btn.attr("data-url");
+            var done = function () {
+                $btn.addClass("is-done").text("COPIADO");
+                setTimeout(function () {
+                    $btn.removeClass("is-done").text("COPIAR");
+                }, 1800);
+            };
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(url).then(done, function () {
+                    window.prompt("Copie o link:", url);
+                });
+            } else {
+                var $tmp = $("<textarea>").val(url).appendTo("body").select();
+                document.execCommand("copy");
+                $tmp.remove();
+                done();
+            }
+        });
+    }
+
     $(".action-go-top").on("click", function (e) {
         e.preventDefault();
         $("html, body").animate({ scrollTop: 0 }, 500);
