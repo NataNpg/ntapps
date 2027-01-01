@@ -255,3 +255,9 @@ input:focus-visible,
   }
 }
 
+
+/* The template frames every feature screenshot with a 1px white inset ring. On
+   the dark palette it reads as a stray border, so the screenshots sit bare. */
+.wg-feature-v01 {
+  box-shadow: none;
+}
