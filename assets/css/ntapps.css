@@ -312,6 +312,29 @@ input:focus-visible,
 }
 
 
+/* A download card that only names the app leaves the visitor guessing which
+   screen they are about to install, so each card carries its own screenshot. */
+.wg-plan .plan-shot {
+  display: block;
+  overflow: hidden;
+  margin: -18px 0 30px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.wg-plan .plan-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 1199px) {
+  .wg-plan .plan-shot {
+    margin: -12px 0 22px;
+  }
+}
+
 /* The template frames every feature screenshot with a 1px white inset ring. On
    the dark palette it reads as a stray border, so the screenshots sit bare. */
 .wg-feature-v01 {
