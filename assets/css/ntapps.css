@@ -150,7 +150,7 @@ input:focus-visible,
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 8px;
-  margin: 34px 0 0;
+  margin: 14px 0 0;
   padding: 0;
   list-style: none;
 }
@@ -186,6 +186,51 @@ input:focus-visible,
   width: 54px;
   color: rgba(255, 255, 255, 0.5);
   font-size: 13px;
+}
+
+/* The numeric AFTVnews code is what people actually type on the TV remote, so
+   it reads as the loudest thing in the row. */
+.dl-code {
+  flex: none;
+  width: 86px;
+  padding: 3px 0;
+  border: 1px solid rgba(var(--primary-rgb), 0.3);
+  border-radius: 999px;
+  background: rgba(var(--primary-rgb), 0.12);
+  color: var(--primary);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-align: center;
+}
+
+.dl-legend {
+  margin: 28px 0 0;
+}
+
+/* Same numeric identity used in the Downloader list, so the visitor learns one
+   shape for the code and finds it wherever an app is named. */
+.code-chip {
+  display: inline-block;
+  margin-inline-start: 9px;
+  padding: 2px 9px;
+  border: 1px solid rgba(var(--primary-rgb), 0.3);
+  border-radius: 999px;
+  background: rgba(var(--primary-rgb), 0.12);
+  color: var(--primary);
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  line-height: 1.5;
+  vertical-align: 0.16em;
+  white-space: nowrap;
+}
+
+.text-slide .code-chip {
+  font-size: 20px;
+  vertical-align: 0.45em;
 }
 
 .dl-url {
@@ -252,6 +297,17 @@ input:focus-visible,
   .dl-url {
     order: 3;
     flex: 1 1 100%;
+  }
+
+  .dl-code {
+    width: 78px;
+    font-size: 12px;
+  }
+
+  /* On a phone the row has room for the name, the code and the copy button;
+     the file size is the one piece nobody reads before typing on the TV. */
+  .dl-size {
+    display: none;
   }
 }
 
